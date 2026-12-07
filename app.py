@@ -65,6 +65,16 @@ st.markdown(
         border-right: 1px solid #1E293B !important;
     }
 
+    [data-testid="stToolbar"],
+    [data-testid="stHeaderActionElements"],
+    #MainMenu,
+    #GithubIcon,
+    footer,
+    [data-testid="stDecoration"] {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
     .hero-banner {
         background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
         border: 1px solid #334155;
