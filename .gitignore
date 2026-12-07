@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vscode/
+desktop.ini
+.streamlit/secrets.toml
+.DS_Store
+youtube_crawler.py
